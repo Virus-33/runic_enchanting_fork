@@ -20,6 +20,6 @@ public class RunicEnchanting {
     }
 
     public static ResourceLocation identify(String path) {
-        return new ResourceLocation(modid, path);
+        return ResourceLocation.fromNamespaceAndPath(modid, path);
     }
 }

@@ -1,5 +1,5 @@
 odLoader="javafml"
-loaderVersion="[46,)"
+loaderVersion="[47,)"
 
 license="MIT"
 issueTrackerURL="later"
@@ -9,4 +9,26 @@ showAsResourcePack=false
   modId="runic_enchanting"
   version="1.0.0.0"
   displayName="Runic Enchanting"
-  
+  updateJSONURL="https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json"
+  displayURL="https://minecraftforge.net"
+  logoFile="icon.png"
+  credits=""
+  authors="brotazoa, Camerman"
+  description='''
+    Find runes over the world and craft enchantments from it. Say "No" to random!
+    '''
+  displayTest="MATCH_VERSION"
+
+[[dependencies.runic_enchanting]]
+  modId="forge"
+  mandatory=true
+  versionRange="[47,)"
+  ordering="NONE"
+  side="BOTH"
+
+[[dependencies.runic_enchanting]]
+  modId="minecraft"
+  mandatory=true
+  versionRange="[1.20.1,1.21)"
+  ordering="NONE"
+  side="BOTH"
