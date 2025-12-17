@@ -1,3 +1,8 @@
+# This is a fork
+
+The original mod is [here](https://github.com/brotazoa/runic_enchanting)  
+This page is dedicated to the Forge fork of mentioned mod
+
 <img align="center" src="img/banner_content.png"/>
 <p align="center"><strong>Runic Enchanting</strong> adds a way to craft enchanted books using runes found throughout the world.</p><br/><br/>
 <img align="center" src="img/banner_rune_enchanting.png"/>

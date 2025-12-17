@@ -1,57 +1,51 @@
 package amorphia.runic_enchanting;
 
-import net.minecraft.util.Identifier;
+import net.minecraft.resources.ResourceLocation;
 
 import java.util.Arrays;
-import java.util.Locale;
 
 public enum Runes
 {
-	AIR(RunicEnchanting.identify("air_rune")),
-	ARMOR(RunicEnchanting.identify("armor_rune")),
-	CUNNING(RunicEnchanting.identify("cunning_rune")),
-	DAMAGE(RunicEnchanting.identify("damage_rune")),
-	DESTRUCTION(RunicEnchanting.identify("destruction_rune")),
-	EARTH(RunicEnchanting.identify("earth_rune")),
-	EQUIPMENT(RunicEnchanting.identify("equipment_rune")),
-	FIRE(RunicEnchanting.identify("fire_rune")),
-	FORCE(RunicEnchanting.identify("force_rune")),
-	INVENTORY(RunicEnchanting.identify("inventory_rune")),
-	LIFE(RunicEnchanting.identify("life_rune")),
-	LUCK(RunicEnchanting.identify("luck_rune")),
-	MELEE(RunicEnchanting.identify("melee_rune")),
-	PRESERVATION(RunicEnchanting.identify("preservation_rune")),
-	PROTECTION(RunicEnchanting.identify("protection_rune")),
-	RANGE(RunicEnchanting.identify("range_rune")),
-	REVENGE(RunicEnchanting.identify("revenge_rune")),
-	SPEED(RunicEnchanting.identify("speed_rune")),
-	SPIRIT(RunicEnchanting.identify("spirit_rune")),
-	TIME(RunicEnchanting.identify("time_rune")),
-	TOOL(RunicEnchanting.identify("tool_rune")),
-	WATER(RunicEnchanting.identify("water_rune")),
-	;
+    AIR(RunicEnchanting.identify("runes/air_rune")),
+    ARMOR(RunicEnchanting.identify("runes/armor_rune")),
+    CUNNING(RunicEnchanting.identify("runes/cunning_rune")),
+    DAMAGE(RunicEnchanting.identify("runes/damage_rune")),
+    DESTRUCTION(RunicEnchanting.identify("runes/destruction_rune")),
+    EARTH(RunicEnchanting.identify("runes/earth_rune")),
+    EQUIPMENT(RunicEnchanting.identify("runes/equipment_rune")),
+    FIRE(RunicEnchanting.identify("runes/fire_rune")),
+    FORCE(RunicEnchanting.identify("runes/force_rune")),
+    INVENTORY(RunicEnchanting.identify("runes/inventory_rune")),
+    LIFE(RunicEnchanting.identify("runes/life_rune")),
+    LUCK(RunicEnchanting.identify("runes/luck_rune")),
+    MELEE(RunicEnchanting.identify("runes/melee_rune")),
+    PRESERVATION(RunicEnchanting.identify("runes/preservation_rune")),
+    PROTECTION(RunicEnchanting.identify("runes/protection_rune")),
+    RANGE(RunicEnchanting.identify("runes/range_rune")),
+    REVENGE(RunicEnchanting.identify("runes/revenge_rune")),
+    SPEED(RunicEnchanting.identify("runes/speed_rune")),
+    SPIRIT(RunicEnchanting.identify("runes/spirit_rune")),
+    TIME(RunicEnchanting.identify("runes/time_rune")),
+    TOOL(RunicEnchanting.identify("runes/tool_rune")),
+    WATER(RunicEnchanting.identify("runes/water_rune")),
+    ;
 
-	public static final Runes[] VALUES_CACHE = Runes.values();
+    public static final Runes[] VALUES_CACHE = Runes.values();
 
-	private final Identifier runeTextureIdentifier;
+    private final ResourceLocation runeTextureIdentifier;
 
-	public static Runes fromIdentifier(Identifier identifier)
-	{
-		return Arrays.stream(VALUES_CACHE).filter(rune -> rune.getRuneTextureIdentifier().equals(identifier)).findFirst().orElseThrow();
-	}
+    public static Runes fromIdentifier(ResourceLocation identifier)
+    {
+        return Arrays.stream(VALUES_CACHE).filter(rune -> rune.getRuneTextureIdentifier().equals(identifier)).findFirst().orElseThrow();
+    }
 
-	public static Runes byName(String name)
-	{
-		return Runes.valueOf(name.toUpperCase(Locale.ROOT));
-	}
+    Runes(ResourceLocation runeTextureLocation)
+    {
+        this.runeTextureIdentifier = runeTextureLocation;
+    }
 
-	Runes(Identifier runeTextureIdentifier)
-	{
-		this.runeTextureIdentifier = runeTextureIdentifier;
-	}
-
-	public Identifier getRuneTextureIdentifier()
-	{
-		return this.runeTextureIdentifier;
-	}
+    public ResourceLocation getRuneTextureIdentifier()
+    {
+        return this.runeTextureIdentifier;
+    }
 }

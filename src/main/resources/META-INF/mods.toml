@@ -1,0 +1,12 @@
+odLoader="javafml"
+loaderVersion="[46,)"
+
+license="MIT"
+issueTrackerURL="later"
+showAsResourcePack=false
+
+[[mods]]
+  modId="runic_enchanting"
+  version="1.0.0.0"
+  displayName="Runic Enchanting"
+  
